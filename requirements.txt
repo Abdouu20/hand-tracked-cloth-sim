@@ -1,0 +1,7 @@
+mediapipe>=0.10.9
+taichi>=1.7.0
+moderngl>=5.10
+glfw>=2.7
+pyrr>=0.10.3
+numpy>=1.24,<2.0
+opencv-python>=4.9
